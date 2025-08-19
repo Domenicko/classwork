@@ -1,0 +1,37 @@
+.team {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-right: 25px;
+  padding: 15px;
+}
+
+.card {
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .team {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+button {
+  background-color: blueviolet;
+  color: black;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  cursor: pointer;
+  border: 3px solid blue;
+  font-size: 15px;
+  padding: 5px 7px;
+  position: relative;
+}
+
+button:hover {
+  background-color: aqua;
+  transition: 0.5ms;
+}
